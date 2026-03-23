@@ -1,0 +1,16 @@
+# Compiled Object files
+*.o
+
+# Compiled Binary files
+*.bin
+
+# Executable and Linkable Format files
+*.elf
+
+# Final OS image files
+os-image
+*.img
+
+# IDE / OS specific files (Good practice to include)
+.vscode/
+.DS_Store
